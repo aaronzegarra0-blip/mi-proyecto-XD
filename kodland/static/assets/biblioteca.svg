@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Biblioteca de sombras">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#11151a"/>
+      <stop offset=".55" stop-color="#231617"/>
+      <stop offset="1" stop-color="#10191a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".55" r=".5">
+      <stop offset="0" stop-color="#78a7ff" stop-opacity=".6"/>
+      <stop offset=".48" stop-color="#d9ab56" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect width="1200" height="720" fill="url(#glow)"/>
+  <path d="M100 118h1000v420H100z" fill="#151313" stroke="#55412d" stroke-width="8"/>
+  <g stroke="#55412d" stroke-width="6">
+    <path d="M100 250h1000M100 385h1000M100 520h1000"/>
+    <path d="M265 118v420M430 118v420M600 118v420M770 118v420M935 118v420"/>
+  </g>
+  <g>
+    <rect x="130" y="154" width="34" height="92" fill="#7f2f37"/>
+    <rect x="170" y="142" width="28" height="104" fill="#d9ab56"/>
+    <rect x="205" y="168" width="42" height="78" fill="#2f756e"/>
+    <rect x="305" y="286" width="34" height="94" fill="#c14f54"/>
+    <rect x="345" y="276" width="28" height="104" fill="#dfb764"/>
+    <rect x="382" y="298" width="40" height="82" fill="#394f7e"/>
+    <rect x="483" y="420" width="34" height="96" fill="#335f85"/>
+    <rect x="525" y="404" width="34" height="112" fill="#c09c47"/>
+    <rect x="565" y="436" width="36" height="80" fill="#763c68"/>
+    <rect x="810" y="150" width="30" height="96" fill="#8d363c"/>
+    <rect x="848" y="134" width="32" height="112" fill="#3f7e74"/>
+    <rect x="887" y="164" width="42" height="82" fill="#d5a451"/>
+  </g>
+  <g transform="translate(514 270)">
+    <path d="M0 70c48-34 103-34 154 0v128c-51-34-106-34-154 0z" fill="#f4efe6" opacity=".92"/>
+    <path d="M154 70c48-34 103-34 154 0v128c-51-34-106-34-154 0z" fill="#efe2c8" opacity=".92"/>
+    <path d="M154 70v128" stroke="#7a6040" stroke-width="4"/>
+    <g fill="#2b1a10" font-family="Georgia,serif" font-size="38" font-weight="700">
+      <text x="37" y="132">R</text><text x="104" y="132">A</text><text x="183" y="132">Y</text><text x="246" y="132">O</text>
+    </g>
+  </g>
+  <path d="M0 540h1200v180H0z" fill="#111114"/>
+  <path d="M140 590c270 40 650 40 920 0" fill="none" stroke="#5c4731" stroke-width="3"/>
+</svg>

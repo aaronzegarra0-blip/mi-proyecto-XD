@@ -1,0 +1,102 @@
+{
+  "6294b225bf7c4c5d8001f8d59856064e": {
+    "current_room": "biblioteca",
+    "unlocked": [
+      "vestibulo",
+      "biblioteca"
+    ],
+    "completed": [
+      "vestibulo"
+    ],
+    "inventory": [
+      "Fragmento A"
+    ],
+    "hints": {},
+    "escaped": false,
+    "log": [
+      "Despertaste en la Estacion de Medianoche.",
+      "El reloj suelta una chispa dorada. Una puerta lateral se abre hacia la biblioteca."
+    ]
+  },
+  "fc0ed95828014dfda19c75c6b2fd0967": {
+    "current_room": "portal",
+    "unlocked": [
+      "vestibulo",
+      "biblioteca",
+      "observatorio",
+      "laboratorio",
+      "portal"
+    ],
+    "completed": [
+      "vestibulo",
+      "biblioteca",
+      "observatorio",
+      "laboratorio",
+      "portal"
+    ],
+    "inventory": [
+      "Fragmento A",
+      "Fragmento R",
+      "Fragmento C",
+      "Fragmento O",
+      "Salida abierta"
+    ],
+    "hints": {},
+    "escaped": true,
+    "log": [
+      "Despertaste en la Estacion de Medianoche.",
+      "El reloj suelta una chispa dorada. Una puerta lateral se abre hacia la biblioteca.",
+      "Una linea de luz cruza la biblioteca y dibuja una escalera hasta el observatorio.",
+      "El telescopio enfoca una puerta bajo el suelo. Huele a metal caliente.",
+      "La mezcla enciende un fusible. El portal central despierta al fondo de la estacion.",
+      "El portal se abre. La estacion deja de ser una trampa y se vuelve una salida."
+    ]
+  },
+  "4e1cde34c2ef4ee7b977ab4377fe1323": {
+    "current_room": "portal",
+    "unlocked": [
+      "vestibulo",
+      "biblioteca",
+      "observatorio",
+      "laboratorio",
+      "portal"
+    ],
+    "completed": [
+      "vestibulo",
+      "biblioteca",
+      "observatorio",
+      "laboratorio",
+      "portal"
+    ],
+    "inventory": [
+      "Fragmento A",
+      "Fragmento R",
+      "Fragmento C",
+      "Fragmento O",
+      "Salida abierta"
+    ],
+    "hints": {},
+    "escaped": true,
+    "log": [
+      "Despertaste en la Estacion de Medianoche.",
+      "El reloj suelta una chispa dorada. Una puerta lateral se abre hacia la biblioteca.",
+      "Una linea de luz cruza la biblioteca y dibuja una escalera hasta el observatorio.",
+      "El telescopio enfoca una puerta bajo el suelo. Huele a metal caliente.",
+      "La mezcla enciende un fusible. El portal central despierta al fondo de la estacion.",
+      "El portal se abre. La estacion deja de ser una trampa y se vuelve una salida."
+    ]
+  },
+  "b5802cecf4a14f50ab89e78c91f8837b": {
+    "current_room": "vestibulo",
+    "unlocked": [
+      "vestibulo"
+    ],
+    "completed": [],
+    "inventory": [],
+    "hints": {},
+    "escaped": false,
+    "log": [
+      "Despertaste en la Estacion de Medianoche."
+    ]
+  }
+}

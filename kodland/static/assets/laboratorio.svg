@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Laboratorio violeta">
+  <defs>
+    <linearGradient id="lab" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#151616"/>
+      <stop offset=".48" stop-color="#23192a"/>
+      <stop offset="1" stop-color="#10201d"/>
+    </linearGradient>
+    <radialGradient id="mix" cx=".5" cy=".45" r=".5">
+      <stop offset="0" stop-color="#d799ff" stop-opacity=".75"/>
+      <stop offset=".42" stop-color="#78a7ff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#lab)"/>
+  <rect width="1200" height="720" fill="url(#mix)"/>
+  <path d="M110 560h980v160H110z" fill="#141214"/>
+  <path d="M190 500h820l80 60H110z" fill="#2b2622" stroke="#67513d" stroke-width="6"/>
+  <g stroke="#65717b" stroke-width="10" stroke-linecap="round">
+    <path d="M290 500V210h220M910 500V210H690M510 210h180"/>
+  </g>
+  <g>
+    <path d="M312 230h86v118c0 42-22 74-43 74s-43-32-43-74z" fill="#d16b72" opacity=".82" stroke="#f4efe6" stroke-width="5"/>
+    <path d="M802 230h86v118c0 42-22 74-43 74s-43-32-43-74z" fill="#78a7ff" opacity=".82" stroke="#f4efe6" stroke-width="5"/>
+    <path d="M540 300h120v155c0 54-31 92-60 92s-60-38-60-92z" fill="#a769d1" opacity=".86" stroke="#f4efe6" stroke-width="6"/>
+    <rect x="332" y="188" width="46" height="42" fill="#d7dbe0"/>
+    <rect x="822" y="188" width="46" height="42" fill="#d7dbe0"/>
+    <rect x="570" y="244" width="60" height="56" fill="#d7dbe0"/>
+  </g>
+  <path d="M398 344c76 26 126 50 174 94" fill="none" stroke="#d16b72" stroke-width="8" stroke-dasharray="12 14"/>
+  <path d="M802 344c-76 26-126 50-174 94" fill="none" stroke="#78a7ff" stroke-width="8" stroke-dasharray="12 14"/>
+  <g fill="#f4efe6" opacity=".8">
+    <circle cx="466" cy="170" r="8"/><circle cx="730" cy="158" r="6"/><circle cx="600" cy="135" r="7"/>
+    <circle cx="655" cy="520" r="5"/><circle cx="530" cy="518" r="4"/>
+  </g>
+  <g fill="#d9ab56" font-family="Georgia,serif" font-size="38" text-anchor="middle">
+    <text x="355" y="470">RUBI</text>
+    <text x="845" y="470">COBALTO</text>
+  </g>
+</svg>

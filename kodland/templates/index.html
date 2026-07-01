@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>La Estacion de Medianoche</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <aside class="side-panel">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <div>
+            <p class="eyebrow">Escape room</p>
+            <h1>Estacion de Medianoche</h1>
+          </div>
+        </div>
+
+        <section class="panel-block">
+          <div class="section-title">
+            <span>Salas</span>
+            <strong id="progressText">0/5</strong>
+          </div>
+          <div id="roomMap" class="room-map" aria-label="Mapa de salas"></div>
+        </section>
+
+        <section class="panel-block">
+          <div class="section-title">
+            <span>Inventario</span>
+          </div>
+          <div id="inventory" class="inventory"></div>
+        </section>
+      </aside>
+
+      <section class="stage" aria-live="polite">
+        <div class="scene-frame">
+          <img id="roomAsset" alt="" src="/static/assets/vestibulo.svg" />
+          <canvas id="sparkCanvas" aria-hidden="true"></canvas>
+          <div class="scene-badge" id="roomBadge">Sala cerrada</div>
+        </div>
+
+        <div class="story-row">
+          <div class="story-copy">
+            <p class="eyebrow" id="roomStatus">Sala actual</p>
+            <h2 id="roomName">Cargando...</h2>
+            <p id="roomMood"></p>
+            <p id="roomPuzzle" class="puzzle-copy"></p>
+          </div>
+
+          <form id="answerForm" class="answer-box">
+            <label id="answerLabel" for="answerInput">Respuesta</label>
+            <div class="answer-line">
+              <input id="answerInput" name="answer" autocomplete="off" />
+              <button type="submit">Probar</button>
+            </div>
+            <p id="feedback" class="feedback"></p>
+          </form>
+        </div>
+      </section>
+
+      <aside class="right-panel">
+        <section class="panel-block">
+          <div class="section-title">
+            <span>Pistas</span>
+            <button id="hintButton" class="ghost-button" type="button">Revelar</button>
+          </div>
+          <ol id="hintList" class="hint-list"></ol>
+        </section>
+
+        <section class="panel-block">
+          <div class="section-title">
+            <span>Registro</span>
+            <button id="resetButton" class="ghost-button danger" type="button">Reiniciar</button>
+          </div>
+          <div id="logList" class="log-list"></div>
+        </section>
+      </aside>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

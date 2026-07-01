@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Vestibulo del reloj">
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1a1d24"/>
+      <stop offset=".52" stop-color="#2d2119"/>
+      <stop offset="1" stop-color="#10151a"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx=".5" cy=".38" r=".5">
+      <stop offset="0" stop-color="#ffe2a0" stop-opacity=".86"/>
+      <stop offset=".42" stop-color="#d9ab56" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#wall)"/>
+  <rect x="0" y="520" width="1200" height="200" fill="#121114"/>
+  <path d="M0 520h1200L990 420H210z" fill="#211b16"/>
+  <path d="M210 420h780l-90-270H300z" fill="#15181d"/>
+  <path d="M0 0h1200v220c-170-42-343-42-520 0S310 262 0 194z" fill="#0d1014" opacity=".8"/>
+  <circle cx="600" cy="240" r="175" fill="url(#lamp)"/>
+  <circle cx="600" cy="240" r="104" fill="#191b20" stroke="#d9ab56" stroke-width="8"/>
+  <circle cx="600" cy="240" r="78" fill="#252018" stroke="#6e5630" stroke-width="2"/>
+  <path d="M600 240l-8-62M600 240l62 16M600 240l-38 50" stroke="#ffe0a2" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="600" cy="240" r="10" fill="#ffe0a2"/>
+  <g fill="#d9ab56" font-family="Georgia,serif" font-size="34" text-anchor="middle">
+    <text x="600" y="140">12</text><text x="700" y="252">3</text><text x="600" y="355">6</text><text x="500" y="252">9</text>
+  </g>
+  <g opacity=".78">
+    <rect x="248" y="170" width="96" height="250" rx="4" fill="#261b14" stroke="#6e5630"/>
+    <rect x="856" y="170" width="96" height="250" rx="4" fill="#261b14" stroke="#6e5630"/>
+    <path d="M280 420h32v100h-32zM888 420h32v100h-32z" fill="#15100d"/>
+  </g>
+  <g filter="url(#soft)" opacity=".45">
+    <circle cx="286" cy="272" r="38" fill="#57b7a8"/>
+    <circle cx="914" cy="292" r="34" fill="#d16b72"/>
+  </g>
+  <path d="M130 578c220 58 710 58 940 0" stroke="#3d3328" stroke-width="2"/>
+  <path d="M180 610c190 44 650 44 840 0" stroke="#594536" stroke-width="2"/>
+</svg>
